@@ -160,6 +160,7 @@ def synthesize(mname, datapath, plotpath, ONAME, build=False, trace=False):
                 print("Configure the precision of the NodeEdgeProjection proj_3")
                 #config["LayerName"]["proj_3"]["Precision"]["accum"] = "ap_fixed<20, 10>" 
                 config["LayerName"]["proj_3"]["Precision"] = "ap_fixed<16, 6>" 
+                #config["LayerName"]["proj_3"]["Precision"] = inputPrecision
                 #config["LayerName"]["proj_3"]["Precision"] = "ap_fixed<32, 16>" 
                 #config["LayerName"]["proj_3"]["accum_t"] = inputPrecision 
                 #config["LayerName"]["proj_3"]["proj_3_accum_t"] = inputPrecision 
