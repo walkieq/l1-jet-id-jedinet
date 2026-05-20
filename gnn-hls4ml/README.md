@@ -1,5 +1,12 @@
 # l1-jet-id-gnn
 
+# Install environment
+
+```bash
+conda env create -f environment.yml
+conda activate hls4ml-l1jetid-gnn
+```
+
 # non kfolding training
 
 ## Prepare the dataset
