@@ -57,7 +57,7 @@ class NodeEdgeProjection(tf.keras.layers.Layer):
         config.update(
             {
                 "receiving": self._receiving,
-                "node_to_edge": self._node_to_edge,
+                "node_to_edge": self._node_to_edge
             }
         )
         return config
